@@ -287,18 +287,15 @@ STAR-Fusion is contributed by [Brian Haas (Broad Institute)](https://personal.br
 ## Referencing STAR-Fusion
 
 STAR-Fusion should be cited as:
-```
 
 Accuracy assessment of fusion transcript detection via read-mapping and de novo fusion transcript assembly-based methods.   Haas, Brian J.; Dobin, Alexander; Li, Bo; Stransky, Nicolas; Pochet, Nathalie; Regev, Aviv; Genome Biology; 2013 [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9)
 
-
-
-Our earlier pre-print (unpublished)
+Our earlier pre-print (unpublished):
 
 STAR-Fusion: Fast and Accurate Fusion Transcript Detection from RNA-Seq
 Brian Haas, Alexander Dobin, Nicolas Stransky, Bo Li, Xiao Yang, Timothy Tickle, Asma Bankapur, Carrie Ganote, Thomas Doak, Natalie Pochet, Jing Sun, Catherine Wu, Thomas Gingeras, Aviv Regev
-bioRxiv 120295; doi: https://doi.org/10.1101/120295
-```
+bioRxiv 120295; doi: https://doi.org/10.1101/120295 [https://www.biorxiv.org/content/10.1101/120295v1](https://www.biorxiv.org/content/10.1101/120295v1)
+
 
 ## Funding
 STAR-Fusion is supported as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki), funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
