@@ -270,6 +270,13 @@ singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
         --denovo_reconstruct
 ```
 
+<a name='Terra'></a>
+## Want to use Terra?
+
+<a href="https://app.terra.bio/">Terra</a> is a cloud-native platform for biomedical researchers to access data, run analysis tools, and collaborate.
+
+Please see [running STAR-Fusion on Terra](Terra) for instructions.
+
 <a name='ContactUs'></a>
 ## Contact Us
 
