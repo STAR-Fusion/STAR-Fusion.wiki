@@ -6,6 +6,7 @@
    * [Running from FASTQ files](Home#RunFromFastq)
    * [Kickstart mode](Home#KickstartMode)
    * Run using [Docker](Home#Docker) or [Singularity](Home#Singularity)
+   * Run using [Terra](Home#Terra)
 * [Fusion Outputs](Home#Outputs)
 * [Inspection and Validation](Home#InspectionValidation)
 * [Fusion Annotation](Home#FusionAnnotation)
