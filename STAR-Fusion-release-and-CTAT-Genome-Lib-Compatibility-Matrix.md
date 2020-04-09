@@ -14,3 +14,7 @@ Plug-n-play and source-level CTAT genome libs are provided for Human (hg19, GRCh
 | STAR-Fusion v1.2.0  | STAR v2.5.3a    | <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/__genome_libs_pre-StarFv1.3/> |
 | STAR-Fusion v1.1.0 | STAR v2.5.3a    | <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/__genome_libs_pre-StarFv1.3/> |
 | STAR-Fusion v1.0.0 | STAR v2.5.2a    | <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/__genome_libs_pre-StarFv1.3/> |
+
+
+
+>For instructions on installing the plug-n-play or source CTAT genome libs, see provided [instructions](https://github.com/STAR-Fusion/STAR-Fusion/wiki/installing-star-fusion#preparing-the-genome-resource-lib).
