@@ -61,7 +61,7 @@ and including the following parameters that are relevant to fusion detection and
 
 ```
           --chimSegmentMin 12 \  # ** essential to invoke chimeric read detection & reporting **
-          --chimJunctionOverhangMin 12 \
+          --chimJunctionOverhangMin 8 \
           --chimOutJunctionFormat 1 \   # **essential** includes required metadata in Chimeric.junction.out file.
           --alignSJDBoverhangMin 10 \
           --alignMatesGapMax 100000 \   # avoid readthru fusions within 100k
@@ -73,7 +73,10 @@ and including the following parameters that are relevant to fusion detection and
           --chimMultimapNmax 20 \
           --chimNonchimScoreDropMin 10 \
           --peOverlapNbasesMin 12 \
-          --peOverlapMMp 0.1 
+          --peOverlapMMp 0.1 \
+          --alignInsertionFlush Right \
+          --alignSplicedMateMapLminOverLmate 0 \
+          --alignSplicedMateMapLmin 30
 ```          
 
 >Essential parameters for use with STAR-Fusion are indicted. Others are current settings used when the alignment is performed with STAR-Fusion.        
