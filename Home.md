@@ -39,6 +39,9 @@ If you have single-end FASTQ files, just use the --left_fq parameter:
 
 >Note, unless you have relatively long single-end reads (ex. at least 100 base length), you will be underpowered for detecting fusion transcripts.
 
+>If you're running the STAR alignment as part of STAR-Fusion, then you'll need ~40G RAM available.  The STAR-Fusion downstream processing doesn't require much RAM.
+
+
 
 <a name='KickstartMode'></a>
 ### Alternatively, Kickstart mode: running STAR yourself, and then running STAR-Fusion using the existing outputs
