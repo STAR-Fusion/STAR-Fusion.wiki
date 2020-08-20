@@ -301,7 +301,7 @@ STAR-Fusion is contributed by [Brian Haas (Broad Institute)](https://personal.br
 
 STAR-Fusion should be cited as:
 
-Accuracy assessment of fusion transcript detection via read-mapping and de novo fusion transcript assembly-based methods.   Haas, Brian J.; Dobin, Alexander; Li, Bo; Stransky, Nicolas; Pochet, Nathalie; Regev, Aviv; Genome Biology; 2013 [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9)
+Accuracy assessment of fusion transcript detection via read-mapping and de novo fusion transcript assembly-based methods.   Haas, Brian J.; Dobin, Alexander; Li, Bo; Stransky, Nicolas; Pochet, Nathalie; Regev, Aviv; Genome Biology; 2019 [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9)
 
 Our earlier pre-print (unpublished):
 
