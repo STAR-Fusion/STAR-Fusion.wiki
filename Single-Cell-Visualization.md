@@ -9,7 +9,7 @@ Cirrocumulus can simultaneously view fusions and single-cell data processed with
 
 ### Running
 
-Launch cirrocumulus from the command line using the command `cirro launch <dataset>...` where dataset can be an h5ad, loom, or fusion_predictions_deconvolved tsv file. For example:
+Launch cirrocumulus from the command line using the command `cirro launch <dataset>...` where dataset can be an h5ad, loom, a Seurat object, or fusion_predictions_deconvolved tsv file. For example:
 
 `cirro launch /data/test_samples_fusion_predictions_samples_deconvolved.tsv,/data/test_samples.h5ad`.
 
