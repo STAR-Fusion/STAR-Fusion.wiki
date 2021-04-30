@@ -12,6 +12,7 @@
 * [Fusion Annotation](Home#FusionAnnotation)
 * [Examine Fusion Effect on Coding Regions](Home#ExamineCodingEffect)
 * [De novo reconstruct fusion transcripts](Home#TrinityReconstruct)
+* [Identifying fusions in single cell transcriptomes]
 * [Example data and execution](Home#ExampleData) 
 * [Run using Docker](Home#Docker)
 * [Run using Singularity](Home#Singularity)
