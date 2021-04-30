@@ -58,5 +58,5 @@ ${STAR_FUSION_BASEDIR}/util/sc/aggregate_and_deconvolve_fusion_outputs.py \
 See the files 'star_fusion_SingleCellPE.fusions.tsv' and 'star_fusion_SingleCellPE.fusions.abridged.tsv' with standard formatting from STAR-Fusion, but including a 'Cell' column to indicate which cell the fusion was identified in.
 
 
-
+>For an example of how fusion-detection at single cell resolution was performed, see [Jerby-Arnon et al. Opposing immune and genetic mechanisms shape oncogenic programs in synovial sarcoma, Nat Med. 2021 Feb;27(2):289-300](https://www.nature.com/articles/s41591-020-01212-6)
 
