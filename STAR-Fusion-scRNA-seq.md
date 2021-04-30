@@ -60,3 +60,4 @@ See the files 'star_fusion_SingleCellPE.fusions.tsv' and 'star_fusion_SingleCell
 
 >For an example of how fusion-detection at single cell resolution was performed, see [Jerby-Arnon et al. Opposing immune and genetic mechanisms shape oncogenic programs in synovial sarcoma, Nat Med. 2021 Feb;27(2):289-300](https://www.nature.com/articles/s41591-020-01212-6)
 
+>For running FusionInspector on single cell data to focus on specific fusion occurrences, see the [FusionInspector sc-RNAseq documentation](https://github.com/FusionInspector/FusionInspector/wiki/FusionInspector-SingleCells), which largely mirrors the processes here.
