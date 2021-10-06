@@ -246,7 +246,7 @@ STAR-Fusion could be run like so via Docker, for example, running within the '${
     # and also have the ctat_genome_lib_build_dir in your current directory.
 
     docker run -v `pwd`:/data --rm trinityctat/starfusion \
-        /usr/local/src/STAR-Fusion/STAR-Fusion \
+        STAR-Fusion \
         --left_fq /data/reads_1.fq.gz \
         --right_fq /data/reads_2.fq.gz \
         --genome_lib_dir /data/ctat_genome_lib_build_dir \
@@ -266,7 +266,7 @@ Singularity is easier and safer to use than Docker, and is our preferred method 
 ```
 singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
         star-fusion-v$version.simg \
-        /usr/local/src/STAR-Fusion/STAR-Fusion \
+        STAR-Fusion \
         --left_fq reads_1.fq.gz \
         --right_fq reads_2.fq.gz \
         --genome_lib_dir /path/to/ctat_genome_lib_build_dir \
