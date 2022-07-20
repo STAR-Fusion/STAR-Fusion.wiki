@@ -10,7 +10,7 @@
 * [Fusion Outputs](#output-from-star-fusion)
 * [Inspection and Validation](#further-inspection-visualization-and-validation)
 * [Fusion Annotation](Home#FusionAnnotation)
-* [Examine Fusion Effect on Coding Regions](Home#ExamineCodingEffect)
+* [Examine Fusion Effect on Coding Regions](#examine-effect-of-fusions-on-coding-regions)
 * [De novo reconstruct fusion transcripts](Home#TrinityReconstruct)
 * [Single cell RNAseq fusion detection](STAR-Fusion-scRNA-seq)
 * [Example data and execution](Home#ExampleData) 
