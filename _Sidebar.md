@@ -1,5 +1,5 @@
 * [STAR-Fusion Wiki Home](https://github.com/STAR-Fusion/STAR-Fusion/wiki)
-* [Installing STAR-Fusion](installing-star-fusion)
+* [Installing STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki/installing-star-fusion)
 * [Software Compatibility Matrix](STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix)
 * [Computing/Hardware Requirements](installing-star-fusion#computing--hardware-requirements-and-execution-times)
 * [Running STAR-Fusion](Home#running-star-fusion)
