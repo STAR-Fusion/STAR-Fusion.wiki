@@ -1,4 +1,4 @@
-<img src="imgs/STAR-Fusion-logo.png" />
+<img src="https://github.com/STAR-Fusion/STAR-Fusion/wiki/imgs/STAR-Fusion-logo.png" />
 
 >Announcements: Interested in finding cancer mutations too?  Checkout our companion [CTAT Mutations Pipeline project](https://github.com/NCIP/ctat-mutations/wiki).
 
