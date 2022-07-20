@@ -2,7 +2,7 @@
 * [Installing STAR-Fusion](installing-star-fusion)
 * [Software Compatibility Matrix](STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix)
 * [Computing/Hardware Requirements](installing-star-fusion#computing--hardware-requirements-and-execution-times)
-* [Running STAR-Fusion](#running-star-fusion)
+* [Running STAR-Fusion](Home#running-star-fusion)
    * [Running from FASTQ files](#running-star-fusion-starting-with-fastq-files-typical)
    * [Kickstart mode](#alternatively-kickstart-mode-running-star-yourself-and-then-running-star-fusion-using-the-existing-outputs)
    * Run using [Docker](#want-to-use-docker) or [Singularity](#want-to-use-singularity)
