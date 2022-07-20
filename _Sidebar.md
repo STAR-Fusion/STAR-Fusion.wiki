@@ -11,7 +11,7 @@
 * [Inspection and Validation](#further-inspection-visualization-and-validation)
 * [Fusion Annotation](Home#FusionAnnotation)
 * [Examine Fusion Effect on Coding Regions](#examine-effect-of-fusions-on-coding-regions)
-* [De novo reconstruct fusion transcripts](Home#TrinityReconstruct)
+* [De novo reconstruct fusion transcripts](#de-novo-reconstruct-fusion-transcripts-using-trinity)
 * [Single cell RNAseq fusion detection](STAR-Fusion-scRNA-seq)
 * [Example data and execution](Home#ExampleData) 
 * [Run using Docker](Home#Docker)
