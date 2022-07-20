@@ -5,7 +5,7 @@
 * [Running STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki#running-star-fusion)
    * [Running from FASTQ files](https://github.com/STAR-Fusion/STAR-Fusion/wiki#running-star-fusion-starting-with-fastq-files-typical)
    * [Kickstart mode](https://github.com/STAR-Fusion/STAR-Fusion/wiki#alternatively-kickstart-mode-running-star-yourself-and-then-running-star-fusion-using-the-existing-outputs)
-   * Run using [Docker](Home#Docker) or [Singularity](#want-to-use-singularity)
+   * Run using [Docker](Home#want-to-use-docker) or [Singularity](#want-to-use-singularity)
    * Run using [Terra](Home#Terra)
 * [Fusion Outputs](Home#Outputs)
 * [Inspection and Validation](Home#InspectionValidation)
