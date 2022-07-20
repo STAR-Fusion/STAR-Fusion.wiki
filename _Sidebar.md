@@ -5,7 +5,7 @@
 * [Running STAR-Fusion](Home#RunnningStarF)
    * [Running from FASTQ files](Home#RunFromFastq)
    * [Kickstart mode](Home#KickstartMode)
-   * Run using [Docker](Home#Docker) or [Singularity](Home#Singularity)
+   * Run using [Docker](Home#Docker) or [Singularity](Singularity)
    * Run using [Terra](Home#Terra)
 * [Fusion Outputs](Home#Outputs)
 * [Inspection and Validation](Home#InspectionValidation)
