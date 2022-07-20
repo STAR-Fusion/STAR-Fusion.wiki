@@ -8,7 +8,7 @@
    * Run using [Docker](#want-to-use-docker) or [Singularity](#want-to-use-singularity)
    * Run using [Terra](#want-to-use-terra)
 * [Fusion Outputs](#output-from-star-fusion)
-* [Inspection and Validation](Home#InspectionValidation)
+* [Inspection and Validation](#further-inspection-visualization-and-validation)
 * [Fusion Annotation](Home#FusionAnnotation)
 * [Examine Fusion Effect on Coding Regions](Home#ExamineCodingEffect)
 * [De novo reconstruct fusion transcripts](Home#TrinityReconstruct)
