@@ -261,7 +261,7 @@ STAR-Fusion could be run like so via Docker, for example, running within the '${
 
 <img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/singularity_logo.png" width=200 >
 
-Singularity is easier and safer to use than Docker, and is our preferred method for running STAR-Fusion. All modern releases of STAR-Fusion have a Singularity image (.simg) offered for download from the [release site](https://github.com/STAR-Fusion/STAR-Fusion/releases).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run STAR-Fusion like so:
+Singularity is easier and safer to use than Docker, and is our preferred method for running STAR-Fusion. All modern releases of STAR-Fusion have a Singularity image (.simg) offered for download from our [STAR-Fusion Singularity Image Release Site](https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/STAR-Fusion/).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run STAR-Fusion like so:
 
 ```
 singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
