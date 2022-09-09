@@ -5,11 +5,13 @@ Run STAR-Fusion on Terra - see the [STAR-Fusion Terra featured workspace](https:
 1.  Upload your FASTQ files to your workspace bucket.
     > Example:
     > 
-    >     gsutil -m cp /foo/bar/projects/*.fastq.gz gs://fc-e0000000/
+    >     gsutil -m cp /foo/bar/projects/*.fastq.gz gs://your_workspace_bucket_name
+
+    The workspace bucket gs url is listed on the workspace dashboard.
 
     Please see [here](https://support.terra.bio/hc/en-us/articles/360024056512-Uploading-to-a-workspace-Google-bucket) for additional documentation.
 
-1.  Import *CTAT/star_fusion_workflow* workflow to your workspace.
+1.  Clone the workflow to your own workspace.
     > See the Terra documentation for [adding a workflow](https://support.terra.bio/hc/en-us/articles/360025674392-Finding-the-workflow-method-you-need-in-the-Methods-Repository). 
 
 
