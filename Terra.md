@@ -1,6 +1,6 @@
 # Terra
 
-Instructions for running STAR-Fusion on [Terra](https://support.terra.bio/). A featured Terra workspace that illustrates running STAR-Fusion is available [here](https://app.terra.bio/#workspaces/ctat-firecloud/STAR-Fusion).
+Run STAR-Fusion on Terra - see the [STAR-Fusion Terra featured workspace](https://app.terra.bio/#workspaces/ctat-firecloud/STAR-Fusion).
 
 1.  Upload your FASTQ files to your workspace bucket.
     > Example:
