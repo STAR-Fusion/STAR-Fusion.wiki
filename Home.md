@@ -12,6 +12,11 @@ See [STAR-Fusion installation instructions wiki pages](installing-star-fusion).
 
 <a name='RunnningStarF'></a>
 
+## Getting started
+
+A [short tutorial](https://github.com/STAR-Fusion/STAR-Fusion-Tutorial/wiki) is available. 
+
+
 ## Running STAR-Fusion
 
 There are two ways to run STAR-Fusion. The typical case is that you're staring with FASTQ files. Alternatively, in the context of a more comprehensive transcriptome analysis pipeline leveraging STAR and the human genome from our CTAT genome lib, you may have a 'Chimeric.junction.out' file generated as one of the outputs from an earlier STAR alignment run.  If so, you can 'kickstart' STAR-Fusion by using just this 'Chimeric.junction.out' file.
