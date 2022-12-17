@@ -13,7 +13,5 @@
 * [De novo reconstruct fusion transcripts](https://github.com/STAR-Fusion/STAR-Fusion/wiki#de-novo-reconstruct-fusion-transcripts-using-trinity)
 * [Single cell RNAseq fusion detection](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-scRNA-seq)
 * [Example data and execution](wiki#ExampleData) 
-* [Run using Docker](wiki#Docker)
-* [Run using Singularity](wiki#Singularity)
 * [FAQ](STAR-Fusion-FAQ)
 * [Contact us](https://github.com/STAR-Fusion/STAR-Fusion/wiki#contact-us)
