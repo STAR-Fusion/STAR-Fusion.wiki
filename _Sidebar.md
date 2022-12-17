@@ -12,6 +12,6 @@
 * [Examine Fusion Effect on Coding Regions](https://github.com/STAR-Fusion/STAR-Fusion/wiki#examine-effect-of-fusions-on-coding-regions)
 * [De novo reconstruct fusion transcripts](https://github.com/STAR-Fusion/STAR-Fusion/wiki#de-novo-reconstruct-fusion-transcripts-using-trinity)
 * [Single cell RNAseq fusion detection](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-scRNA-seq)
-* [Example data and execution](wiki#ExampleData) 
+* [Tutorial with example data and execution](https://github.com/STAR-Fusion/STAR-Fusion-Tutorial/wiki) 
 * [FAQ](STAR-Fusion-FAQ)
 * [Contact us](https://github.com/STAR-Fusion/STAR-Fusion/wiki#contact-us)
