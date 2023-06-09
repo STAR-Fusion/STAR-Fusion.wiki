@@ -9,6 +9,7 @@
    * Run using [Terra](https://github.com/STAR-Fusion/STAR-Fusion/wiki#want-to-use-terra)
 * [Fusion Outputs](https://github.com/STAR-Fusion/STAR-Fusion/wiki#output-from-star-fusion)
 * [Inspection and Validation](https://github.com/STAR-Fusion/STAR-Fusion/wiki#further-inspection-visualization-and-validation)
+* [Extract breakpoint-adjacent sequences](https://github.com/STAR-Fusion/STAR-Fusion/wiki#extract-sequences-adjacent-to-the-fusion-transcript-breakpoint)
 * [Examine Fusion Effect on Coding Regions](https://github.com/STAR-Fusion/STAR-Fusion/wiki#examine-effect-of-fusions-on-coding-regions)
 * [De novo reconstruct fusion transcripts](https://github.com/STAR-Fusion/STAR-Fusion/wiki#de-novo-reconstruct-fusion-transcripts-using-trinity)
 * [Single cell RNAseq fusion detection](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-scRNA-seq)
