@@ -199,6 +199,37 @@ The PFAM information corresponds to the positions of the domains in the putative
 
 >Note, fusion annotation and examination of coding effects are additionally performed on FusionInspector outputs if '--FusionInspector inspect|validate' is invoked in your STAR-Fusion run.
 
+<a name='BreakpointSequences'></a>
+## Extract sequences adjacent to the fusion transcript breakpoint
+
+A utility script is provided to append the breakpoint adjacent sequences that could be used for designing primers for PCR based validation:
+
+    STAR-Fusion/util/append_fusion_brkpt_adjacent_sequence.pl   star-fusion.fusion_predictions.abridged.tsv $CTAT_GENOME_LIB/
+
+A column 'FusionSeq' is added providing the breakpoint-adjacent sequences, in upper/lowercase for alternate sides of the breakpoint.
+
+```
+0       THRA--AC090627.1
+1       30
+2       93
+3       30.00
+4       91.96
+5       ONLY_REF_SPLICE
+6       THRA^ENSG00000126351.11
+7       chr17:40086853:+
+8       AC090627.1^ENSG00000235300.4
+9       chr17:48294347:+
+10      YES_LDAS
+11      81036.5448
+12      GT
+13      1.8892
+14      AG
+15      1.9656
+16      ["INTRACHROMOSOMAL[chr17:8.20Mb]"]
+17      CCATCACCCGTGTGGTGGACTTTGCCAAAAAACTGCCCATGTTCTCCGAGcaatttcgagtgcaagtgccacagtgtcagctaaagaaacacaactgcgg
+```
+
+
 
 
 <a name='TrinityReconstruct'></a>
