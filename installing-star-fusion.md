@@ -87,6 +87,9 @@ The latest release of STAR-Fusion will be compatible with the currently availabl
                              --dfam_db human \
                              --human_gencode_filter
 
+
+>When building the human ctat genome lib with the --human_gencode_filter, certain reference annotation and genome sequence modifications are performed to facilitate the identification of certain more challenging fusions (usually involving IGH). These differences are described [here](https://github.com/NCIP/ctat-genome-lib-builder/wiki/human_customized_genome_lib).
+
 Note, the above builder has a number of additional software requirements including blast, hmmer, among others.  See the [ctat-genome-lib-builder wiki](https://github.com/NCIP/ctat-genome-lib-builder/wiki) for full installation details.  Using our Docker or Singularity images for doing this step is easiest and preferred if you're planning to go this route.  For example, **if you have Singularity installed**, you can leverage the singularity image we provide on our release downloads page and run like so:
 
     
