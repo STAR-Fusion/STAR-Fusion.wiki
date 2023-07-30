@@ -66,7 +66,7 @@ The latest release of STAR-Fusion will be compatible with the currently availabl
 >**If you're looking to apply STAR-Fusion using a different target**, you'll need to generate the required resources as described by our [ctat-genome-lib-builder](https://github.com/NCIP/ctat-genome-lib-builder/wiki) resource builder.  The ctat-genome-lib-builder comes included in the STAR-Fusion software.
 
 
-## Preparing the genome resource lib
+## Preparing the genome resource lib (Only if not using plug-n-play)
 
 **Preferred**  If you downloaded the large (30G) 'plug-n-play' resource lib, then just untar/gz the archive and use it directly.  
 
