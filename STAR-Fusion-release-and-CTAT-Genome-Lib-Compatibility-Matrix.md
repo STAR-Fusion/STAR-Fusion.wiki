@@ -5,7 +5,7 @@ Plug-n-play and source-level CTAT genome libs are provided for Human (hg19, GRCh
 
 | STAR-Fusion version|  STAR aligner version | CTAT Genome Libs |
 |:-------------------|:----------------------|:-----------------|
-| STAR-Fusion v1.10.0 | STAR v2.7.8a    | [CTAT genome lib StarFv1.10](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/__genome_libs_StarFv1.10/) |
+| STAR-Fusion v1.10.0 and newer | STAR v2.7.8a or newer    | [CTAT genome lib StarFv1.10](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/__genome_libs_StarFv1.10/) |
 
 
 # Deprecated genome libs as of Mar, 2023
