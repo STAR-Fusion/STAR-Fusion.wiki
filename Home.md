@@ -349,7 +349,7 @@ bioRxiv 120295; doi: https://doi.org/10.1101/120295 [https://www.biorxiv.org/con
 Data sets leveraged for the above paper are available on Zenodo as:
 - [simulated 50 PE fusion reads and template fusion target sequences](https://zenodo.org/records/13354907)
 - [simulated 101 PE fusion reads](https://zenodo.org/records/13359589)
-- [cancer cell line reads or names of reads in the case of CCLE](https://zenodo.org/records/13363154)
+- [cancer cell line reads or names of reads in the case of CCLE](https://zenodo.org/records/13363154). For CCLE sequence data, visit [the CCLE site](https://portals.broadinstitute.org/ccle/home).
 
 
 ## Funding
