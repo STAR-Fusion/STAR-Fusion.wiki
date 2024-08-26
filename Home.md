@@ -346,5 +346,11 @@ Brian Haas, Alexander Dobin, Nicolas Stransky, Bo Li, Xiao Yang, Timothy Tickle,
 bioRxiv 120295; doi: https://doi.org/10.1101/120295 [https://www.biorxiv.org/content/10.1101/120295v1](https://www.biorxiv.org/content/10.1101/120295v1)
 
 
+Data sets leveraged for the above paper are available on Zenodo as:
+- [simulated 50 PE fusion reads and template fusion target sequences](https://zenodo.org/records/13354907)
+- [simulated 101 PE fusion reads](https://zenodo.org/records/13359589)
+- [cancer cell line reads or names of reads in the case of CCLE](https://zenodo.org/records/13363154)
+
+
 ## Funding
 STAR-Fusion is supported as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki), funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
