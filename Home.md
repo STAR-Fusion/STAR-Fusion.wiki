@@ -64,6 +64,7 @@ Parameters that we recommend for running STAR (as of STAR-v2.7.2a) as part of ST
           --outSAMstrandField intronMotif \  # include for potential use with StringTie for assembly
           --outSAMunmapped Within 
 ```
+>Note, the "--twopassMode Basic" setting leads to data-set dependent behavior - ie., if you subsample your reads, there's no guarantee you'll find the same fusion even if the fusion reads are in that subsample.   For sample-independent performance, use "--twopassMode None"
 
 and including the following parameters that are relevant to fusion detection and STAR-Fusion execution:
 
