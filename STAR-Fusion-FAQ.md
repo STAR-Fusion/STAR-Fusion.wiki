@@ -33,3 +33,13 @@ sample_name (tab) /path/to/left.fq (tab) /path/to/right.fq
 ...
 
 listing all the samples to be processed.
+
+
+# Can I make my own custom CTAT Genome Library?
+
+You can make your own custom ctat genome library using our building process: [https://github.com/TrinityCTAT/ctat-genome-lib-builder/wiki](https://github.com/TrinityCTAT/ctat-genome-lib-builder/wiki).
+
+Users have explored doing this for the dog genome, plant genomes, and others with success.  It can take some time (days) to generate, so if you're doing work with human or mouse, consider using the precompiled ctat genome libs provided.
+
+
+
