@@ -98,6 +98,8 @@ This will (in part) generate a file called 'Chimeric.out.junction', which is use
 
 >Note, if you use this -J Chimeric.out.junction file, it is essential that the new '--chimOutJunctionFormat 1' parameter was used, since this integrates alignment statistics at the end of the junction file, which are used for estimating the FFPM fusion ~expression estimates.
 
+>The -J Chimeric.out.junction file can also be provided gzipped (eg. -J Chimeric.out.junction.gz). STAR-Fusion decompresses it into star_fusion_outdir/star-fusion.preliminary/ for use during the run.
+
 <a name='Outputs'></a>
 ## Output from STAR-Fusion
 
