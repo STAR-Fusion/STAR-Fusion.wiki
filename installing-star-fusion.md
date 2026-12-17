@@ -58,7 +58,7 @@ Execution times are largely determined by how long it takes for STAR to align re
 <a name='data_resources_required'></a>
 ### Data Resources Required:
 
-A reference genome and corresponding protein-coding gene annotation set, including blast-matching gene pairs must be provided to STAR-Fusion.  We provide several alternative resources for human fusion transcript detection depending on whether you want to use GRCh37 or GRCh38 reference human genomes and corresponding [Gencode](https://www.gencodegenes.org/) annotation sets.  Options are available here: <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/>, so choose one, and below we refer to it as 'CTAT_resource_lib.tar.gz'.  The 'plug-n-play' libs are that... just download, unpack it (tar -zxvf filename.tar.gz)   
+A reference genome and corresponding protein-coding gene annotation set, including blast-matching gene pairs must be provided to STAR-Fusion.  We provide resources for human fusion transcript detection based on the GRCh38 reference human genome and corresponding [Gencode](https://www.gencodegenes.org/) annotation sets (GRCh37/hg19 and T2T-CHM13 libs are no longer provided, as of Dec 2026).  Options are available here: <https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/>, so choose one, and below we refer to it as 'CTAT_resource_lib.tar.gz'.  The 'plug-n-play' libs are that... just download, unpack it (tar -zxvf filename.tar.gz)   
 
 >Use the plug-n-play library if possible. Building the source one takes hours to days and available as a last resort.
 

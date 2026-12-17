@@ -1,5 +1,7 @@
 
-Plug-n-play and source-level CTAT genome libs are provided for Human (hg19, GRChg38) and Mouse (contemporary) that are compatible with the corresponding STAR-Fusion software releases and corresponding version of the STAR aligner.
+Plug-n-play and source-level CTAT genome libs are provided for Human (GRCh38) and Mouse (contemporary) that are compatible with the corresponding STAR-Fusion software releases and corresponding version of the STAR aligner.
+
+>As of Dec 2026, GRCh37 (hg19) and T2T-CHM13 CTAT genome libs are no longer provided. The latest human lib is GRCh38 GENCODE v49 (Dec152026). To update the fusion annotations of an installed lib, see [here](https://github.com/TrinityCTAT/ctat-genome-lib-builder/wiki/Upgrading-and-Supplementing-an-Installed-CTAT-Genome-Lib).
 
 # Currently supported genome libs
 
